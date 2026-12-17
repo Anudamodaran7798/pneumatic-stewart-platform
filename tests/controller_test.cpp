@@ -34,7 +34,7 @@ void digitalWrite(int pin, int state) {
 #define FESTO_MIN_ADC 100
 #define FESTO_MAX_ADC 900
 #define FESTO_RUN_MS 200
-#include "../FestoCylinder/FestoCylinder.ino"
+#include "../bench/FestoCylinderBench/FestoCylinderBench.ino"
 
 void tick(int adc, int expectedExtend, int expectedRetract) {
   feedback = adc;
