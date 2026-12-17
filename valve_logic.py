@@ -25,9 +25,9 @@ PORT_STATES = {
 
 
 if __name__ == "__main__":
-    # Illustrative readings in arbitrary common units, not test measurements.
+    # Example ADC readings around the same band as the Arduino sketch.
     print("feedback   decision   bottom port    top port")
-    for sample in (35, 47, 48, 50, 52, 53, 65):
-        state = choose_state(target=50, measured=sample, tolerance=2)
+    for sample in (480, 503, 504, 512, 520, 521, 550):
+        state = choose_state(target=512, measured=sample, tolerance=8)
         bottom, top = PORT_STATES[state]
         print(f"{sample:>8}   {state:<10} {bottom:<14} {top}")
