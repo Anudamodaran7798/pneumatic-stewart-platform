@@ -1,0 +1,7 @@
+Component,Model or specification,Role
+Pneumatic cylinder,DSNU-16-100-P-A,Double-acting 16 mm bore and 100 mm stroke
+Piezoelectric valve,VEMP-BS-3-13-D19-F-28T1,Air supply and exhaust
+Valve electronics,VAVE-P12-TP-5YL1L-P,Valve drive
+Position sensor,SDAT-MHS-M100-1L-SV-E-0.3-M8,Magnetic piston position feedback
+Tubing,4 mm inner diameter and 6 mm outer diameter,Air lines
+Controller,Arduino Uno or Mega,Feedback and command logic
